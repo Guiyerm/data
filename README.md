@@ -4,7 +4,7 @@
 
 **Ingeniería de datos en banca · SQL · ETL/ELT · Calidad de datos**
 
-[![Ver el proyecto](assets/boton-proyecto.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/docs/guia.md) [![Ver prácticas](assets/boton-practicas.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/README.md) [![LinkedIn](assets/boton-linkedin.svg)](https://www.linkedin.com/in/guillermo-pintos)
+[![Ver el proyecto](assets/boton-proyecto.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/docs/guia.md) [![Ver prácticas](assets/boton-practicas.svg)](#modulos) [![LinkedIn](assets/boton-linkedin.svg)](https://www.linkedin.com/in/guillermo-pintos)
 
 ## ![](assets/seccion-01.svg) Sobre mí
 
@@ -22,15 +22,190 @@ Trabajo como Data Engineer en el sector bancario. Desarrollo y mantengo flujos d
 
 ## ![](assets/seccion-03.svg) Bitácora de práctica
 
-Uso este repo para mi práctica diaria. Los ejercicios se guardan en la [rama de estudio](https://github.com/Guiyerm/data/tree/estudio/sesion-02), separada de esta portada. Voy subiendo ejercicios a medida que avanzo en la [ruta de Ingeniería de Datos de BigDataStack](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento). Cada práctica ejecutable queda en **Python (.py)** y **Google Colab (.ipynb)**, con ejemplos y resultados esperados.
+Uso este repo para mi práctica diaria, siguiendo la [ruta de BigDataStack](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento). Los ejercicios viven en la [rama de estudios](https://github.com/Guiyerm/data/tree/estudio/sesion-02), separada de esta portada.
 
-### Fundamentos de BigDataStack
+<a name="modulos"></a>
 
-[**Ver las resoluciones de los módulos 01 a 05**](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/README.md) en orden, con enlaces a **Python** y **Google Colab**. Incluyen el gestor de gastos, un proceso de ventas de CSV a JSON y una simulación de trabajo en equipo con ramas de Git. Son resoluciones propias de consignas públicas verificadas.
+Abrí un módulo para ver qué ejercicios están resueltos. Los módulos 01 a 05 muestran las prácticas publicadas hasta ahora; el módulo 06 incluye las 33 consignas públicas.
 
-**Nuevo · Módulo 06: Fundamentos de datos.** [Ver los 33 ejercicios resueltos](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/README.md), en el orden de las ocho lecciones. Incluye prácticas en Python y Colab, como comparar CSV y Parquet con 50.000 ventas y comprobar el stock con una operación atómica.
+<details>
 
-## ![](assets/seccion-04.svg) Proyecto actual: calidad de datos en pedidos
+<summary><strong>01 · Introducción a la ingeniería de datos</strong></summary>
+
+- Roles de ingeniería, análisis y ciencia de datos
+- Etapas del ciclo del dato y dónde investigar un problema
+
+[![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/01_oficio_y_ciclo.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/17cb3b84bde37cb5c5540c223304298b32ff4c8c/fundamentos/01_oficio_y_ciclo.ipynb)
+
+</details>
+
+<details>
+
+<summary><strong>02 · Tu ordenador como herramienta</strong></summary>
+
+- Crear una estructura de proyecto y respaldar archivos
+- Ordenar y limpiar archivos temporales
+- Leer un cron simulado
+- Contar registros de un CSV sin el encabezado
+
+[![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/02_archivos_y_terminal.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/17cb3b84bde37cb5c5540c223304298b32ff4c8c/fundamentos/02_archivos_y_terminal.ipynb)
+
+</details>
+
+<details>
+
+<summary><strong>03 · Pensamiento lógico y programación</strong></summary>
+
+- Resumen de gastos por categoría
+- Gestor de gastos por consola
+- Quiz de opción múltiple
+- Agenda de contactos
+
+[![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/03_gestor_gastos.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/17cb3b84bde37cb5c5540c223304298b32ff4c8c/fundamentos/03_gestor_gastos.ipynb)
+
+</details>
+
+<details>
+
+<summary><strong>04 · Python desde cero</strong></summary>
+
+- Leer ventas de un CSV y exportar un reporte JSON
+- Calcular el total de una categoría y el ranking de clientes
+- Desglosar ventas por categoría
+- Validar filas y registrar los rechazos
+
+[![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/04_ventas_csv_a_json.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/17cb3b84bde37cb5c5540c223304298b32ff4c8c/fundamentos/04_ventas_csv_a_json.ipynb)
+
+</details>
+
+<details>
+
+<summary><strong>05 · Git en equipo y flujo profesional</strong></summary>
+
+- Crear e integrar ramas de forma secuencial
+- Simular dos ramas en paralelo e inspeccionar el historial
+- Preparar un checklist de ingreso a un equipo
+
+[![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/05_git_en_equipo.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/17cb3b84bde37cb5c5540c223304298b32ff4c8c/fundamentos/05_git_en_equipo.ipynb)
+
+</details>
+
+<details>
+
+<summary><strong>06 · Fundamentos de datos · 33 ejercicios</strong></summary>
+
+Abrí una lección para ver sus ejercicios. También podés ir al [índice completo del módulo](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/README.md).
+
+<details>
+
+<summary><strong>1. Dato, información y decisión · 4</strong></summary>
+
+- Clasificación del ejemplo de la cafetería
+- Tipos primitivos
+- Temperaturas y decisión
+- Nulos, vacíos y datos presentes
+
+[Ver resolución](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/01_dato_informacion_y_decision.md) · [![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/01_dato_informacion_y_decision.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/12058e76c9d65e0ebde35d10ed8ec4fad988bd95/fundamentos/modulo_06/01_dato_informacion_y_decision.ipynb)
+
+</details>
+
+<details>
+
+<summary><strong>2. Almacenamiento, tamaños y paralelismo · 4</strong></summary>
+
+- Problemas y eras
+- Orden cronológico
+- Estimación de tamaños
+- Carga secuencial y paralela
+
+[Ver resolución](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/02_historia_y_tamano.md) · [![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/02_historia_y_tamano.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/12058e76c9d65e0ebde35d10ed8ec4fad988bd95/fundamentos/modulo_06/02_historia_y_tamano.ipynb)
+
+</details>
+
+<details>
+
+<summary><strong>3. Tipos de datos y campos opcionales · 4</strong></summary>
+
+- Clasificar datos del delivery
+- Aplanar películas
+- Importes opcionales
+- Detectar campos defectuosos
+
+[Ver resolución](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/03_tipos_y_json.md) · [![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/03_tipos_y_json.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/12058e76c9d65e0ebde35d10ed8ec4fad988bd95/fundamentos/modulo_06/03_tipos_y_json.ipynb)
+
+</details>
+
+<details>
+
+<summary><strong>4. CSV, JSON y JSONL · 4</strong></summary>
+
+- Separador y decimal regional
+- JSON anidado a CSV plano
+- JSONL por línea
+- Calidad del CSV
+
+[Ver resolución](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/04_csv_json_y_jsonl.md) · [![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/04_csv_json_y_jsonl.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/12058e76c9d65e0ebde35d10ed8ec4fad988bd95/fundamentos/modulo_06/04_csv_json_y_jsonl.ipynb)
+
+</details>
+
+<details>
+
+<summary><strong>5. Parquet: conversión, metadatos y proyección · 5</strong></summary>
+
+- Columnas imprescindibles
+- De CSV a Parquet
+- Metadatos
+- Facturación por producto
+- Una columna, mismo total
+
+[Ver resolución](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/05_parquet.md) · [![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/05_parquet.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/12058e76c9d65e0ebde35d10ed8ec4fad988bd95/fundamentos/modulo_06/05_parquet.ipynb)
+
+</details>
+
+<details>
+
+<summary><strong>6. Bases de datos, relaciones y concurrencia · 5</strong></summary>
+
+- Familias de bases
+- Archivo o base
+- Modelo de biblioteca
+- Carrera sin atomicidad
+- Comprobación y descuento indivisibles
+
+[Ver resolución](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/06_bases_y_concurrencia.md) · [![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/06_bases_y_concurrencia.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/12058e76c9d65e0ebde35d10ed8ec4fad988bd95/fundamentos/modulo_06/06_bases_y_concurrencia.ipynb)
+
+</details>
+
+<details>
+
+<summary><strong>7. Deduplicación, ETL y zonas de datos · 4</strong></summary>
+
+- Duplicados de reejecución
+- Reservas del día
+- Raw, procesado y final
+- Validación sin cortar el lote
+
+[Ver resolución](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/07_viaje_del_dato.md) · [![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/07_viaje_del_dato.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/12058e76c9d65e0ebde35d10ed8ec4fad988bd95/fundamentos/modulo_06/07_viaje_del_dato.ipynb)
+
+</details>
+
+<details>
+
+<summary><strong>8. Roles y organización de un equipo de datos · 3</strong></summary>
+
+- Asignar responsabilidades
+- Diseñar dos equipos
+- Centralizado, embebido o híbrido
+
+[Ver resolución](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/08_equipo_de_datos.md)
+
+</details>
+
+</details>
+
+**Próximo:** módulo 07, Docker y contenedores.
+
+## ![](assets/seccion-04.svg) Proyecto propio: calidad de datos en pedidos
 
 Una tienda ficticia necesita saber si puede confiar en su carga diaria de pedidos. El proyecto empieza leyendo un CSV y termina comparando los códigos de origen y destino.
 
