@@ -12,7 +12,11 @@ En esta sesión distinguimos el dato crudo, la información que resulta de inter
 
 Ejecutá [Python](../fundamentos/modulo_06/01_importes_y_datos_faltantes.py) o abrí el [notebook](../fundamentos/modulo_06/01_importes_y_datos_faltantes.ipynb) en Colab. Antes de probarlo: ¿qué denominador usarías para el promedio y qué pasaría si reemplazaras `None` por `0`?
 
-## Orden para seguir
+## Resultado
+
+[Resoluciones de las 33 consignas en el orden del curso](../fundamentos/modulo_06/README.md). El módulo quedó resuelto en el repositorio.
+
+## Plan de la sesión
 
 1. Revisar la lección oficial y resolver sus consignas si aparecen en la pestaña **Ejercicios**.
 2. Seguir con las lecciones del módulo, incluyendo tipos de datos, CSV/JSON y Parquet. Mantener el orden de la página.

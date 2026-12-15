@@ -14,7 +14,7 @@ Ejercicios resueltos en el orden de la [ruta de BigDataStack](https://bigdatasta
 - **03:** calentamiento, gestor de gastos, quiz y agenda. Los menús se prueban con entradas simuladas.
 - **04:** total de electrónica, ranking, reporte por categoría y validación de archivos. Los errores de fila se registran sin tirar abajo el procesamiento.
 - **05:** simulación secuencial y paralela de ramas con Git y una guía de ingreso al equipo. No se crean PRs ni se modifica `main` en GitHub.
-- **06:** [Próxima sesión de Fundamentos de datos](../sesiones/03-fundamentos-de-datos.md). La primera lección se pudo consultar por enlace directo; la práctica adjunta es propia.
+- **06:** [33 consignas de Fundamentos de datos, resueltas en orden](modulo_06/README.md). Documentación, Python y Colab.
 - **07:** Docker figura bloqueado sin cuenta en el índice. Las consignas oficiales no se han verificado.
 
 Ejecutá, por ejemplo, `python fundamentos/04_ventas_csv_a_json.py` desde la raíz, o abrí el notebook correspondiente en Colab. Las cinco parejas se probaron y produjeron la misma salida. El bloque 05 requiere Git.
