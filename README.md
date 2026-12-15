@@ -4,7 +4,7 @@
 
 **Ingeniería de datos en banca · SQL · ETL/ELT · Calidad de datos**
 
-[![Ver el proyecto](assets/boton-proyecto.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/docs/guia.md) [![Ver prácticas](assets/boton-practicas.svg)](https://github.com/Guiyerm/data/tree/estudio/sesion-02/notebooks) [![LinkedIn](assets/boton-linkedin.svg)](https://www.linkedin.com/in/guillermo-pintos)
+[![Ver el proyecto](assets/boton-proyecto.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/docs/guia.md) [![Ver prácticas](assets/boton-practicas.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/README.md) [![LinkedIn](assets/boton-linkedin.svg)](https://www.linkedin.com/in/guillermo-pintos)
 
 ## ![](assets/seccion-01.svg) Sobre mí
 
@@ -23,6 +23,10 @@ Trabajo como Data Engineer en el sector bancario. Desarrollo y mantengo flujos d
 ## ![](assets/seccion-03.svg) Bitácora de práctica
 
 Uso este repo para mi práctica diaria. Los ejercicios se guardan en la [rama de estudio](https://github.com/Guiyerm/data/tree/estudio/sesion-02), separada de esta portada. Voy subiendo ejercicios a medida que avanzo en la [ruta de Ingeniería de Datos de BigDataStack](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento). Cada práctica ejecutable queda en **Python (.py)** y **Google Colab (.ipynb)**, con ejemplos y resultados esperados.
+
+### Fundamentos de BigDataStack
+
+[**Ver las resoluciones de los módulos 01 a 05**](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/README.md) en orden, con enlaces a **Python** y **Google Colab**. Incluyen el gestor de gastos, un proceso de ventas de CSV a JSON y una simulación de trabajo en equipo con ramas de Git. Son resoluciones propias de consignas públicas verificadas.
 
 ## ![](assets/seccion-04.svg) Proyecto actual: calidad de datos en pedidos
 
