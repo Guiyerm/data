@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="324" viewBox="0 0 1120 324" role="img" aria-labelledby="title desc">
+  <title id="title">Guillermo Pintos | Data Engineer</title>
+  <desc id="desc">Portada en azul petróleo, turquesa y verde lima. Un flujo de datos recorre ingesta, calidad y entrega.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1120" y2="324" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b172a"/><stop offset=".56" stop-color="#10263b"/><stop offset="1" stop-color="#123b3d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1004 154) scale(300 240)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38cabb" stop-opacity=".19"/><stop offset="1" stop-color="#38cabb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0v28" fill="none" stroke="#a9ebe8" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1118" height="322" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="324" fill="url(#base)"/>
+    <rect x="690" width="430" height="324" fill="url(#grid)"/>
+    <rect width="1120" height="324" fill="url(#glow)"/>
+    <path d="M0 0h1120v4H0z" fill="#60e3cb"/>
+    <path d="M834 310h230l56-56" fill="none" stroke="#a9ebe8" stroke-opacity=".24"/>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+      <rect x="60" y="55" width="12" height="12" rx="3" fill="#6ff3d6"/>
+      <text x="88" y="68" fill="#a7e9e0" font-size="22" font-weight="650" letter-spacing="4">PORTFOLIO</text>
+      <text x="59" y="148" fill="#f3f9ff" font-size="66" font-weight="750">Guillermo Pintos</text>
+      <text x="60" y="211" fill="#6ff3d6" font-size="43" font-weight="650">Data Engineer</text>
+      <text x="61" y="270" fill="#c4d6e7" font-size="24">Banca · ETL / ELT · Calidad de datos</text>
+    </g>
+    <g transform="translate(721 83)">
+      <rect width="343" height="159" rx="22" fill="#0c2030" stroke="#81dbcd" stroke-opacity=".48"/>
+      <path d="M72 63h57m85 0h57" stroke="#6ff3d6" stroke-width="3" stroke-linecap="round"/>
+      <path d="m120 56 8 7-8 7m142-14 8 7-8 7" fill="none" stroke="#6ff3d6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#173b47" stroke="#69e9d3" stroke-width="2">
+        <circle cx="55" cy="63" r="22"/><circle cx="172" cy="63" r="30"/><circle cx="288" cy="63" r="22"/>
+      </g>
+      <g fill="none" stroke="#b6fff0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M48 55h14v16H48zM51 60h8m-8 5h8"/>
+        <path d="m162 63 7 7 13-15" stroke="#d7f780" stroke-width="4"/>
+        <path d="M280 62h16v10h-16zM282 57h12m-10-5h8"/>
+      </g>
+      <g fill="#c1e2e4" font-family="system-ui, sans-serif" font-size="15" font-weight="650" text-anchor="middle" letter-spacing="1">
+        <text x="55" y="126">INGESTA</text><text x="172" y="126">CALIDAD</text><text x="288" y="126">ENTREGA</text>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1118" height="322" rx="28" fill="none" stroke="#40837e" stroke-width="2"/>
+</svg>
