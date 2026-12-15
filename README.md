@@ -213,12 +213,10 @@ Abrí una lección para ver sus ejercicios. También podés ir al [índice compl
 
 Fechas de carga en **hora de Argentina**. La bitácora resume los hitos de la rama de estudios; no cuenta cambios de diseño del portfolio.
 
-| Fecha | Qué se subió | Commits |
-| --- | --- | --- |
-| **15/12/26** | Prácticas de calidad y conciliación de pedidos. Resoluciones de los módulos 01 a 05 y los 33 ejercicios del módulo 06. | [Conciliación](https://github.com/Guiyerm/data/commit/835d0a63dd7017384796dda3001aa46a93b094aa) · [Módulos 01–05](https://github.com/Guiyerm/data/commit/1cdd64248f6befcdf2190be82d83d75343e1cf68) · [Módulo 06](https://github.com/Guiyerm/data/commit/38f36bb135a85356f88870cb5bf71fa1843d89e8) |
-| **14/12/26** | Primera sesión: cómo viaja el dato y cómo detectar códigos de pedido repetidos en un CSV. | [Sesión inicial](https://github.com/Guiyerm/data/commit/dc03597a8a786c44610e839dfed073e4c443d856) · [Validador y guía](https://github.com/Guiyerm/data/commit/a38a002074a2cc044ed0ef0db71088f988cba35e) |
-
-[**Ver historial en vivo de la rama de estudios**](https://github.com/Guiyerm/data/commits/estudio/sesion-02/) · GitHub actualiza este historial con cada commit.
+| Fecha | Qué se subió |
+| --- | --- |
+| **15/12/26** | Prácticas de calidad y conciliación de pedidos. Resoluciones de los módulos 01 a 05 y los 33 ejercicios del módulo 06. |
+| **14/12/26** | Primera sesión: cómo viaja el dato y cómo detectar códigos de pedido repetidos en un CSV. |
 
 ## ![](assets/seccion-04.svg) Proyecto propio: calidad de datos en pedidos
 
