@@ -1,0 +1,23 @@
+# Fundamentos de ingeniería de datos
+
+Ejercicios resueltos en el orden de la [ruta de BigDataStack](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento). El código y los datos son propios; cada práctica enlaza su consigna pública. Esta carpeta no es un registro de finalización del curso ni reproduce todos sus cuestionarios interactivos.
+
+| Bloque | Fuente | Resolución |
+| --- | --- | --- |
+| Oficio y ciclo del dato | [Lección y ejercicios](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento/introduccion-ingenieria/que-hace-ingeniero-datos?tab=ejercicios) | [Python](01_oficio_y_ciclo.py) · [Abrir en Colab](https://colab.research.google.com/github/Guiyerm/data/blob/17cb3b84bde37cb5c5540c223304298b32ff4c8c/fundamentos/01_oficio_y_ciclo.ipynb) |
+| Terminal, rutas y archivos | [Lección y ejercicios](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento/tu-ordenador/crear-mover-copiar-borrar?tab=ejercicios) | [Python](02_archivos_y_terminal.py) · [Abrir en Colab](https://colab.research.google.com/github/Guiyerm/data/blob/17cb3b84bde37cb5c5540c223304298b32ff4c8c/fundamentos/02_archivos_y_terminal.ipynb) |
+| Lógica: gestor de gastos, quiz y agenda | [Lección y ejercicios](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento/pensamiento-logico/proyecto-programa-real?tab=ejercicios) | [Python](03_gestor_gastos.py) · [Abrir en Colab](https://colab.research.google.com/github/Guiyerm/data/blob/17cb3b84bde37cb5c5540c223304298b32ff4c8c/fundamentos/03_gestor_gastos.ipynb) |
+| Python: ventas CSV a JSON | [Lección y ejercicios](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento/python-desde-cero/proyecto-csv-ventas?tab=ejercicios) | [Python](04_ventas_csv_a_json.py) · [Abrir en Colab](https://colab.research.google.com/github/Guiyerm/data/blob/17cb3b84bde37cb5c5540c223304298b32ff4c8c/fundamentos/04_ventas_csv_a_json.ipynb) |
+| Git: ramas, integración y checklist | [Lección y ejercicios](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento/git-equipo/proyecto-colaborar-repo?tab=ejercicios) | [Python](05_git_en_equipo.py) · [Abrir en Colab](https://colab.research.google.com/github/Guiyerm/data/blob/17cb3b84bde37cb5c5540c223304298b32ff4c8c/fundamentos/05_git_en_equipo.ipynb) |
+
+- **01–02:** respuestas representativas y prácticas de archivos con datos ficticios, sin cambiar tu equipo ni tu cron.
+- **03:** calentamiento, gestor de gastos, quiz y agenda. Los menús se prueban con entradas simuladas.
+- **04:** total de electrónica, ranking, reporte por categoría y validación de archivos. Los errores de fila se registran sin tirar abajo el procesamiento.
+- **05:** simulación secuencial y paralela de ramas con Git y una guía de ingreso al equipo. No se crean PRs ni se modifica `main` en GitHub.
+- **06–07:** Fundamentos de datos y Docker aparecen bloqueados sin cuenta en la página. Sus ejercicios oficiales quedan pendientes de acceso.
+
+Ejecutá, por ejemplo, `python fundamentos/04_ventas_csv_a_json.py` desde la raíz, o abrí el notebook correspondiente en Colab. Las cinco parejas se probaron y produjeron la misma salida. El bloque 05 requiere Git.
+
+## Práctica adicional: pedidos
+
+Los ejercicios previos son propios y complementarios, no consignas oficiales: [guía de pedidos](../docs/guia.md), [scripts](../scripts/) y [notebooks](../notebooks/). Los casos incluyen duplicados, IDs vacíos, conciliación y diferencias entre origen y destino.
