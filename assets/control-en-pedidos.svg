@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="123" viewBox="0 0 792 123" role="img" aria-labelledby="t d">
+<title id="t">Control de pedidos</title><desc id="d">Origen y destino tienen tres filas: falta P003 y se repite P002.</desc>
+<rect x=".5" y=".5" width="791" height="122" rx="16" fill="#0b172a" stroke="#40837e"/>
+<path d="M264 23v77m264-77v77" stroke="#40837e" stroke-opacity=".7"/>
+<g font-family="system-ui, sans-serif" text-anchor="middle">
+<g font-size="18" font-weight="700" letter-spacing="1.5" fill="#c4d6e7"><text x="132" y="44">CONTEO</text><text x="396" y="44">FALTANTE</text><text x="660" y="44">REPETIDO</text></g>
+<g font-size="32" font-weight="750"><text x="132" y="87" fill="#6ff3d6">3 vs. 3</text><text x="396" y="87" fill="#d7f780">P003</text><text x="660" y="87" fill="#d7f780">P002</text></g></g>
+</svg>
