@@ -28,6 +28,8 @@ Uso este repo para mi práctica diaria. Los ejercicios se guardan en la [rama de
 
 [**Ver las resoluciones de los módulos 01 a 05**](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/README.md) en orden, con enlaces a **Python** y **Google Colab**. Incluyen el gestor de gastos, un proceso de ventas de CSV a JSON y una simulación de trabajo en equipo con ramas de Git. Son resoluciones propias de consignas públicas verificadas.
 
+**Nuevo · Módulo 06: Fundamentos de datos.** [Ver los 33 ejercicios resueltos](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_06/README.md), en el orden de las ocho lecciones. Incluye prácticas en Python y Colab, como comparar CSV y Parquet con 50.000 ventas y comprobar el stock con una operación atómica.
+
 ## ![](assets/seccion-04.svg) Proyecto actual: calidad de datos en pedidos
 
 Una tienda ficticia necesita saber si puede confiar en su carga diaria de pedidos. El proyecto empieza leyendo un CSV y termina comparando los códigos de origen y destino.
