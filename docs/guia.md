@@ -42,3 +42,13 @@ git diff --staged -- docs/guia.md
 ```
 
 `git status` muestra qué archivos cambiaron. `git diff` muestra las ediciones que todavía no preparaste con `git add`; `git diff --staged` muestra las que preparaste para el próximo commit. Si corregís una palabra después de `git add`, esa corrección queda en `git diff` hasta que vuelvas a preparar el archivo.
+
+## Práctica completa en dos formatos
+
+Cada práctica ejecutable se guarda en `.py` y `.ipynb`. Para correr localmente los mismos ejercicios del notebook (lectura del CSV, códigos repetidos, comparación de importes y `git diff`), necesitás Python 3 y Git:
+
+```bash
+python scripts/practicar_pedidos_y_git.py
+```
+
+La parte de Git usa un repositorio temporal y no cambia esta rama ni el repositorio local.
