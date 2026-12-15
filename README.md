@@ -1,8 +1,10 @@
-# Guillermo Pintos | Data Engineer
+![Guillermo Pintos, Data Engineer. Ingesta, calidad y entrega de datos.](assets/portada-datos.svg)
+
+# Portfolio de ingeniería de datos
 
 **Ingeniería de datos en banca · SQL · ETL/ELT · Calidad de datos**
 
-[LinkedIn](https://www.linkedin.com/in/guillermo-pintos) · [Guía del proyecto](https://github.com/Guiyerm/data/blob/estudio/sesion-02/docs/guia.md) · [Notebooks de práctica](https://github.com/Guiyerm/data/tree/estudio/sesion-02/notebooks)
+**[Ver el proyecto](#proyecto-actual-calidad-de-datos-en-pedidos)** · **[Mi stack](#mi-stack)** · [LinkedIn](https://www.linkedin.com/in/guillermo-pintos)
 
 ## Sobre mí
 
@@ -33,7 +35,7 @@ Una tienda ficticia necesita saber si puede confiar en su carga diaria de pedido
 | Conciliación de filas | Explicar cuántas filas entraron, cuántas tienen problemas y si cierran los totales. | [Python](https://github.com/Guiyerm/data/blob/estudio/sesion-02/scripts/conciliar_pedidos.py) · [Colab](https://colab.research.google.com/github/Guiyerm/data/blob/1e18cb6663aeac14315ff3143dd2c25e56a0edf4/notebooks/04_conciliacion_de_pedidos.ipynb) |
 | Origen vs. destino | Detectar faltantes y duplicados aunque el número de filas coincida. | [Python](https://github.com/Guiyerm/data/blob/estudio/sesion-02/scripts/comparar_origen_destino.py) · [Colab](https://colab.research.google.com/github/Guiyerm/data/blob/f120bcfc89a75b06d582daca3f44bdf2f6bf74a8/notebooks/05_origen_y_destino.ipynb) |
 
-**Ejemplo:** origen y destino tienen 3 filas. Aun así, el control detecta que falta `P003` y que sobra una copia de `P002`.
+> **El mismo total puede ocultar una carga incorrecta.** Origen y destino tienen 3 filas. El control detecta que falta `P003` y que sobra una copia de `P002`.
 
 Desde la rama `estudio/sesion-02`, en la raíz del repositorio:
 
@@ -41,4 +43,4 @@ Desde la rama `estudio/sesion-02`, en la raíz del repositorio:
 python scripts/comparar_origen_destino.py
 ```
 
-También podés abrir cualquiera de los notebooks en Colab y ejecutar las celdas de arriba abajo. Los ejemplos usan datos ficticios: no incluyen información ni código de clientes o empleadores.
+Abrí **Colab** desde la tabla para ejecutar el ejemplo en el navegador, o consultá la [guía del proyecto](https://github.com/Guiyerm/data/blob/estudio/sesion-02/docs/guia.md) para hacerlo en tu equipo. Los ejemplos usan datos ficticios: no incluyen información ni código de clientes o empleadores.
