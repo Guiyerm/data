@@ -6,6 +6,8 @@
 
 [![Ver el proyecto](assets/boton-proyecto.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/docs/guia.md) [![Ver prácticas](assets/boton-practicas.svg)](#modulos) [![LinkedIn](assets/boton-linkedin.svg)](https://www.linkedin.com/in/guillermo-pintos)
 
+[Ver fechas de actividad](#actividad)
+
 ## ![](assets/seccion-01.svg) Sobre mí
 
 Trabajo como Data Engineer en el sector bancario. Desarrollo y mantengo flujos de datos, investigo incidentes de carga y valido que los datos coincidan entre origen y destino antes de que se usen en reportes. Me interesa especialmente detectar cuándo dos cargas tienen el mismo total, pero no contienen los mismos registros.
@@ -204,6 +206,19 @@ Abrí una lección para ver sus ejercicios. También podés ir al [índice compl
 </details>
 
 **Próximo:** módulo 07, Docker y contenedores.
+
+<a name="actividad"></a>
+
+## Actividad de estudio
+
+Fechas de carga en **hora de Argentina**. La bitácora resume los hitos de la rama de estudios; no cuenta cambios de diseño del portfolio.
+
+| Fecha | Qué se subió | Commits |
+| --- | --- | --- |
+| **15/12/26** | Prácticas de calidad y conciliación de pedidos. Resoluciones de los módulos 01 a 05 y los 33 ejercicios del módulo 06. | [Conciliación](https://github.com/Guiyerm/data/commit/835d0a63dd7017384796dda3001aa46a93b094aa) · [Módulos 01–05](https://github.com/Guiyerm/data/commit/1cdd64248f6befcdf2190be82d83d75343e1cf68) · [Módulo 06](https://github.com/Guiyerm/data/commit/38f36bb135a85356f88870cb5bf71fa1843d89e8) |
+| **14/12/26** | Primera sesión: cómo viaja el dato y cómo detectar códigos de pedido repetidos en un CSV. | [Sesión inicial](https://github.com/Guiyerm/data/commit/dc03597a8a786c44610e839dfed073e4c443d856) · [Validador y guía](https://github.com/Guiyerm/data/commit/a38a002074a2cc044ed0ef0db71088f988cba35e) |
+
+[**Ver historial en vivo de la rama de estudios**](https://github.com/Guiyerm/data/commits/estudio/sesion-02/) · GitHub actualiza este historial con cada commit.
 
 ## ![](assets/seccion-04.svg) Proyecto propio: calidad de datos en pedidos
 
