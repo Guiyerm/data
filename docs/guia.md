@@ -21,3 +21,22 @@ Duplicado en registro 3: P002
 ```
 
 La numeración empieza en el primer registro de datos, sin contar el encabezado. Si no hay repetidos, el script no imprime nada. Este ejemplo solo controla códigos duplicados; no valida fechas ni importes.
+
+## Leer una fila y revisar un código repetido
+
+`csv.DictReader` usa los encabezados como claves. Por ejemplo, `pedido["id_pedido"]` devuelve `"P001"` para la primera fila del ejemplo. Los campos del CSV se leen como texto, incluso el importe.
+
+Si `P001` aparece con importes distintos ($1.000 y $1.500), el código se repite pero las filas no son idénticas. Conservá ambas y verificá el pedido en el origen antes de decidir qué corregir. El script actual solo avisa que el código está repetido: no compara importes ni borra filas.
+
+## Revisar un cambio con Git
+
+Después de editar esta guía desde la raíz del repositorio:
+
+```bash
+git status
+git diff -- docs/guia.md
+git add docs/guia.md
+git diff --staged -- docs/guia.md
+```
+
+`git status` muestra qué archivos cambiaron. `git diff` muestra las ediciones que todavía no preparaste con `git add`; `git diff --staged` muestra las que preparaste para el próximo commit. Si corregís una palabra después de `git add`, esa corrección queda en `git diff` hasta que vuelvas a preparar el archivo.
