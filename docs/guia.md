@@ -6,6 +6,8 @@ Práctica propia para BigDataStack. Todos los datos son ficticios.
 - `scripts/validar_pedidos.py`: detecta códigos repetidos sin cambiar el archivo.
 - [Lógica y ejemplos](logica-duplicados.md): pseudocódigo de la práctica.
 
+- [Abrir el notebook en Google Colab](https://colab.research.google.com/github/Guiyerm/data/blob/448daad877777c5c89fa32d97791551434857205/notebooks/02_pedidos_y_git.ipynb): ejecutá la práctica completa desde el navegador.
+
 ## Cómo probarlo
 
 Desde la raíz del repositorio, con Python 3 y sin instalar paquetes:
