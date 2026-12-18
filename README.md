@@ -17,10 +17,10 @@ Trabajo como Data Engineer en el sector bancario. Desarrollo y mantengo flujos d
 | Área | Herramientas y experiencia |
 | --- | --- |
 | SQL y procesamiento | SQL, Impala, Hive, Cloudera CDP |
-| Ingesta y orquestación | Apache NiFi, Apache Airflow, ETL/ELT |
+| Ingesta y orquestación | Apache NiFi, Apache Airflow, Python para DAGs en producción, ETL/ELT |
 | Almacenamiento y catálogo | HDFS, Parquet, Apache Kudu, Apache Atlas |
 | Calidad y desarrollo | Conciliación, validación de claves y duplicados, Git y GitLab |
-| Práctica | Python, PySpark y Google Colab |
+| Práctica | Docker, PySpark y Google Colab |
 
 ## ![](assets/seccion-03.svg) Bitácora de práctica
 
@@ -205,7 +205,22 @@ Abrí una lección para ver sus ejercicios. También podés ir al [índice compl
 
 </details>
 
-**Próximo:** módulo 07, Docker y contenedores.
+<details>
+
+<summary><strong>07 · Docker y contenedores · lecciones 01–04</strong></summary>
+
+- Fijé el resultado esperado de una conciliación de pedidos ficticios.
+- Preparé el chequeo del motor de Docker y una ejecución con los archivos de entrada en solo lectura.
+- Separé los CSV del código para usar la misma imagen con distintos lotes.
+- El caso de prueba tiene **4 filas de cada lado**, pero encuentra pedidos faltantes y sobrantes.
+
+[Ver guía y comandos](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_07/README.md) · [Dockerfile](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_07/Dockerfile) · [![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_07/conciliar_en_docker.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/c44d89c03b56e064b1563c965e9c4079c6d81fd8/fundamentos/modulo_07/conciliar_en_docker.ipynb)
+
+El cuaderno ejecuta solo el control en Python; los comandos Docker se hacen en un equipo con el motor instalado.
+
+</details>
+
+**Próximo:** Docker Compose, redes y volúmenes.
 
 <a name="actividad"></a>
 
@@ -215,6 +230,7 @@ Fechas de carga en **hora de Argentina**. La bitácora resume los hitos de la ra
 
 | Fecha | Qué se subió |
 | --- | --- |
+| **18/12/26** | Agregué la práctica de conciliación con Docker: Python, Colab y Dockerfile. |
 | **15/12/26** | Prácticas de calidad y conciliación de pedidos. Resoluciones de los módulos 01 a 05 y los 33 ejercicios del módulo 06. |
 | **14/12/26** | Primera sesión: cómo viaja el dato y cómo detectar códigos de pedido repetidos en un CSV. |
 
