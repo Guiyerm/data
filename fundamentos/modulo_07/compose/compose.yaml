@@ -1,0 +1,33 @@
+name: pedidos-docker07
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: laboratorio
+      POSTGRES_PASSWORD: solo_practica_local
+      POSTGRES_DB: pedidos
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U laboratorio -d pedidos"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - auditoria_db:/var/lib/postgresql/data
+    networks:
+      - datos
+  auditoria:
+    build: .
+    environment:
+      PGHOST: db
+      PGDATABASE: pedidos
+      PGUSER: laboratorio
+      PGPASSWORD: solo_practica_local
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - datos
+volumes:
+  auditoria_db:
+networks:
+  datos:

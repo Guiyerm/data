@@ -1,6 +1,6 @@
 # Módulo 07 · Docker y contenedores
 
-**Práctica propia, lecciones 01–04.** Sigue el orden de [Docker y contenedores en BigDataStack](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento/docker). No reproduce las consignas privadas ni marca avance en la plataforma. Se usa un lote ficticio de pedidos, sin datos de clientes.
+**Prácticas propias, lecciones 01–06.** Sigue el orden de [Docker y contenedores en BigDataStack](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento/docker). No reproduce las consignas privadas ni marca avance en la plataforma. Se usa un lote ficticio de pedidos, sin datos de clientes.
 
 | Lección | Práctica | Código |
 | --- | --- | --- |
@@ -8,6 +8,8 @@
 | [02 · Instalación](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento/docker/instalar-docker-desktop) | Verificar que el cliente encuentre el motor y que un contenedor llegue a ejecutarse. | [Comandos](#02--comprobar-docker) |
 | [03 · Primer contenedor](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento/docker/tu-primer-contenedor) | Ejecutar el mismo control con Python en una imagen y montar el lote en solo lectura. | [Comandos](#03--ejecutar-con-una-imagen-existente) |
 | [04 · Imágenes y Dockerfiles](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento/docker/imagenes-y-dockerfiles) | Construir una imagen que empaquete el código, con los CSV separados. | [Dockerfile](Dockerfile) · [Comandos](#04--construir-una-imagen-propia) |
+| [05 · Docker Compose](compose/README.md#05--esperar-a-postgresql-y-comprobar-la-conexión) | Esperar a PostgreSQL y validar la conexión desde el contenedor Python. | [Compose](compose/compose.yaml) |
+| [06 · Redes y volúmenes](compose/README.md#06--conservar-la-auditoría-al-recrear-postgresql) | Repetir un lote sin duplicarlo y comprobar que la auditoría sobrevive a recrear la base. | [Python](compose/auditar_lotes.py) · [Cuaderno](compose/auditar_lotes.ipynb) |
 
 ## 01 · Fijar la referencia
 
@@ -63,4 +65,4 @@ $LASTEXITCODE  # esperado: 0
 
 **Pregunta:** ¿qué cambiarías para ejecutar otro lote sin tocar ni reconstruir la imagen?
 
-**Siguiente bloque:** Docker Compose, redes y volúmenes, seguido de CSV → Python → PostgreSQL.
+**Continuación:** [lecciones 05 y 06, Compose, redes y volúmenes](compose/README.md). El siguiente bloque es Docker para datos y el proyecto CSV → Python → PostgreSQL.

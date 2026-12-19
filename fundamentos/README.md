@@ -15,7 +15,7 @@ Ejercicios resueltos en el orden de la [ruta de BigDataStack](https://bigdatasta
 - **04:** total de electrónica, ranking, reporte por categoría y validación de archivos. Los errores de fila se registran sin tirar abajo el procesamiento.
 - **05:** simulación secuencial y paralela de ramas con Git y una guía de ingreso al equipo. No se crean PRs ni se modifica `main` en GitHub.
 - **06:** [33 consignas de Fundamentos de datos, resueltas en orden](modulo_06/README.md). Documentación, Python y Colab.
-- **07:** [Docker y contenedores, lecciones 01–04](modulo_07/README.md). Práctica propia de conciliación en Python y Colab, primer contenedor y Dockerfile.
+- **07:** [Docker y contenedores, lecciones 01–06](modulo_07/README.md). Prácticas propias en Python y Colab: conciliación, Dockerfile, Compose, redes y auditoría persistente.
 
 Ejecutá, por ejemplo, `python fundamentos/04_ventas_csv_a_json.py` desde la raíz, o abrí el notebook correspondiente en Colab. Las cinco parejas se probaron y produjeron la misma salida. El bloque 05 requiere Git.
 
