@@ -1,6 +1,6 @@
 # Módulo 07 · Docker y contenedores
 
-**Prácticas propias, lecciones 01–06.** Sigue el orden de [Docker y contenedores en BigDataStack](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento/docker). No reproduce las consignas privadas ni marca avance en la plataforma. Se usa un lote ficticio de pedidos, sin datos de clientes.
+**Prácticas propias, lecciones 01–08.** Sigue el orden de [Docker y contenedores en BigDataStack](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento/docker). No reproduce las consignas privadas ni marca avance en la plataforma. Se usa un lote ficticio de pedidos, sin datos de clientes.
 
 | Lección | Práctica | Código |
 | --- | --- | --- |
@@ -10,6 +10,8 @@
 | [04 · Imágenes y Dockerfiles](https://bigdatastack.dev/profesion/ingenieria-datos/entrenamiento/docker/imagenes-y-dockerfiles) | Construir una imagen que empaquete el código, con los CSV separados. | [Dockerfile](Dockerfile) · [Comandos](#04--construir-una-imagen-propia) |
 | [05 · Docker Compose](compose/README.md#05--esperar-a-postgresql-y-comprobar-la-conexión) | Esperar a PostgreSQL y validar la conexión desde el contenedor Python. | [Compose](compose/compose.yaml) |
 | [06 · Redes y volúmenes](compose/README.md#06--conservar-la-auditoría-al-recrear-postgresql) | Repetir un lote sin duplicarlo y comprobar que la auditoría sobrevive a recrear la base. | [Python](compose/auditar_lotes.py) · [Cuaderno](compose/auditar_lotes.ipynb) |
+| [07 · Docker para datos](etl/README.md#07--levantar-postgresql) | Levantar PostgreSQL, inicializar la tabla y comprobar el servicio. | [Compose](etl/compose.yaml) |
+| [08 · Proyecto ETL](etl/README.md#08--csv--python--postgresql) | Cargar pedidos, separar rechazos y verificar que una reejecución no duplique registros. | [Python](etl/etl_pedidos.py) · [Cuaderno](etl/etl_pedidos.ipynb) |
 
 ## 01 · Fijar la referencia
 
@@ -65,4 +67,4 @@ $LASTEXITCODE  # esperado: 0
 
 **Pregunta:** ¿qué cambiarías para ejecutar otro lote sin tocar ni reconstruir la imagen?
 
-**Continuación:** [lecciones 05 y 06, Compose, redes y volúmenes](compose/README.md). El siguiente bloque es Docker para datos y el proyecto CSV → Python → PostgreSQL.
+**Continuación:** [lecciones 05 y 06, Compose, redes y volúmenes](compose/README.md). [Lecciones 07 y 08: Docker para datos y proyecto CSV → Python → PostgreSQL](etl/README.md).

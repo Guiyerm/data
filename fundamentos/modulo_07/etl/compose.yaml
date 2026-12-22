@@ -1,0 +1,40 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: practica
+      POSTGRES_USER: datos
+      POSTGRES_PASSWORD: ${LAB_DB_PASSWORD:?Copiá .env.example a .env}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U datos -d practica"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - pedidos_pg:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/01-pedidos.sql:ro
+  etl:
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      PGHOST: postgres
+      PGDATABASE: practica
+      PGUSER: datos
+      PGPASSWORD: ${LAB_DB_PASSWORD:?Copiá .env.example a .env}
+    volumes:
+      - ./datos:/app/datos:ro
+  pgadmin:
+    image: dpage/pgadmin4:9.10
+    profiles: ["ui"]
+    environment:
+      PGADMIN_DEFAULT_EMAIL: alumno@example.com
+      PGADMIN_DEFAULT_PASSWORD: ${LAB_PGADMIN_PASSWORD:-solo-laboratorio-admin-19}
+    ports:
+      - "127.0.0.1:5050:80"
+    depends_on:
+      postgres:
+        condition: service_healthy
+volumes:
+  pedidos_pg:
