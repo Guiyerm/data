@@ -207,7 +207,7 @@ Abrí una lección para ver sus ejercicios. También podés ir al [índice compl
 
 <details>
 
-<summary><strong>07 · Docker y contenedores · lecciones 01–06</strong></summary>
+<summary><strong>07 · Docker y contenedores · lecciones 01–08</strong></summary>
 
 - Fijé el resultado esperado de una conciliación de pedidos ficticios.
 - Preparé el chequeo del motor de Docker y una ejecución con los archivos de entrada en solo lectura.
@@ -227,9 +227,18 @@ El cuaderno ejecuta solo el control en Python; los comandos Docker se hacen en u
 
 El cuaderno prueba el flujo con SQLite. Docker Compose y PostgreSQL quedan para ejecutar localmente.
 
+### Ejercicios 07 y 08 · Servicios de datos y ETL de pedidos
+
+- **07 · Docker para datos:** preparé PostgreSQL con una tabla inicial y un control de disponibilidad.
+- **08 · Proyecto ETL:** cargué pedidos ficticios, separé errores y comprobé que repetir el lote no duplica registros. La prueba con SQLite cargó **3 pedidos**, informó **4 rechazos** y no agregó filas en la segunda corrida.
+
+[Ver guía y comandos](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_07/etl/README.md) · [![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_07/etl/etl_pedidos.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/92c91c537dc898a2f59d86064eafda73a12be9ee/fundamentos/modulo_07/etl/etl_pedidos.ipynb)
+
+Probé la lógica del script y el cuaderno con SQLite. La ejecución de Compose con PostgreSQL y pgAdmin queda para un equipo con Docker.
+
 </details>
 
-**Próximo:** Docker para datos y el proyecto CSV → Python → PostgreSQL.
+**Próximo:** módulo 08, SQL. Podemos usar los pedidos cargados para practicar filtros, agregaciones y controles de calidad.
 
 <a name="actividad"></a>
 
@@ -239,6 +248,7 @@ Fechas de carga en **hora de Argentina**. La bitácora resume los hitos de la ra
 
 | Fecha | Qué se subió |
 | --- | --- |
+| **21/12/26** | Completé las prácticas 07 y 08 de Docker: servicios de datos y ETL de pedidos con validación, rechazos y reejecución. |
 | **19/12/26** | Sumé las prácticas 05 y 06 de Docker: Compose, red interna y auditoría persistente. |
 | **18/12/26** | Agregué la práctica de conciliación con Docker: Python, Colab y Dockerfile. |
 | **15/12/26** | Prácticas de calidad y conciliación de pedidos. Resoluciones de los módulos 01 a 05 y los 33 ejercicios del módulo 06. |
