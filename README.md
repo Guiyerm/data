@@ -257,7 +257,24 @@ Las 27 comprobaciones del script y las celdas del cuaderno pasaron con DuckDB lo
 
 </details>
 
-**Próximo:** módulo 09, SQL analítico avanzado.
+<details>
+
+<summary><strong>09 · SQL analítico avanzado · 8 lecciones y 18 comprobaciones</strong></summary>
+
+- **01–03 · Motor y ventanas:** DuckDB con Parquet/JSON, series temporales, ROW_NUMBER, RANK y DENSE_RANK.
+- **04–05 · Historización:** cambios reales con LAG, vigencias con LEAD, acumulados y medias móviles con ROWS/RANGE.
+- **06–07 · Optimización:** planes EXPLAIN y EXPLAIN ANALYZE, comparación del escaneo secuencial y del índice ART en una búsqueda puntual.
+- **08 · Proyecto de cohortes:** retención por primera actividad, deduplicación cliente-mes, reactivaciones y períodos futuros no observables.
+
+**Resultado:** en la cohorte ficticia de enero (3 clientes), la retención es 100% en M0, 33,33% en M1 y 66,67% en M2. La matriz distingue períodos con cero actividad de los que aún no se pueden medir.
+
+[Ver guía y matriz](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_09/README.md) · [Consultas SQL](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_09/consultas.sql) · [![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_09/practica_sql_avanzado.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/d726c49a3d5a205c8514d9c752893144a897e49b/fundamentos/modulo_09/practica_sql_avanzado.ipynb)
+
+18 comprobaciones aprobadas en DuckDB local; lectura HTTPS pública probada como ejercicio adicional.
+
+</details>
+
+**Próximo:** módulo 10, Python para ingeniería de datos.
 
 <a name="actividad"></a>
 
@@ -267,7 +284,7 @@ Fechas de carga en **hora de Argentina**. La bitácora resume los hitos de la ra
 
 | Fecha | Qué se subió |
 | --- | --- |
-| **24/12/26** | Publiqué el laboratorio de SQL (12 lecciones, 27 comprobaciones), incluyendo conciliación, joins, NULLs, fechas y DuckDB. |
+| **24/12/26** | Publiqué los módulos SQL (12 lecciones, 27 comprobaciones) y SQL analítico avanzado (8 lecciones, 18 comprobaciones), con historial de pedidos y proyecto de cohortes. |
 | **21/12/26** | Completé las prácticas 07 y 08 de Docker: servicios de datos y ETL de pedidos con validación, rechazos y reejecución. |
 | **19/12/26** | Sumé las prácticas 05 y 06 de Docker: Compose, red interna y auditoría persistente. |
 | **18/12/26** | Agregué la práctica de conciliación con Docker: Python, Colab y Dockerfile. |
