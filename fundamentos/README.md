@@ -19,6 +19,8 @@ Ejercicios resueltos en el orden de la [ruta de BigDataStack](https://bigdatasta
 
 - **08:** [SQL — 12 lecciones, 27 comprobaciones](modulo_08/README.md). Consultas SQL, Python y Colab; conciliación por clave, NULLs, fechas y DuckDB.
 
+- **09:** [SQL analítico avanzado — 8 lecciones, 18 comprobaciones](modulo_09/README.md). Ventanas, historial, optimización, Parquet/JSON y proyecto de cohortes.
+
 Ejecutá, por ejemplo, `python fundamentos/04_ventas_csv_a_json.py` desde la raíz, o abrí el notebook correspondiente en Colab. Las cinco parejas se probaron y produjeron la misma salida. El bloque 05 requiere Git.
 
 ## Práctica adicional: pedidos
