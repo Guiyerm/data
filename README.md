@@ -4,4 +4,5 @@
 
 - [Fundamentos en orden: Python y Colab](fundamentos/README.md)
 - [Mini proyecto propio de pedidos](docs/guia.md)
-- [Próxima sesión: Fundamentos de datos (módulo 06)](sesiones/03-fundamentos-de-datos.md)
+- [SQL: laboratorio de pedidos (módulo 08)](fundamentos/modulo_08/README.md)
+- Próximo: módulo 09, SQL analítico avanzado.

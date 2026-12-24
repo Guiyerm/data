@@ -17,6 +17,8 @@ Ejercicios resueltos en el orden de la [ruta de BigDataStack](https://bigdatasta
 - **06:** [33 consignas de Fundamentos de datos, resueltas en orden](modulo_06/README.md). Documentación, Python y Colab.
 - **07:** [Docker y contenedores, lecciones 01–08](modulo_07/README.md). Prácticas propias en Python y Colab: conciliación, Dockerfile, Compose, redes, auditoría persistente y ETL de pedidos con PostgreSQL.
 
+- **08:** [SQL — 12 lecciones, 27 comprobaciones](modulo_08/README.md). Consultas SQL, Python y Colab; conciliación por clave, NULLs, fechas y DuckDB.
+
 Ejecutá, por ejemplo, `python fundamentos/04_ventas_csv_a_json.py` desde la raíz, o abrí el notebook correspondiente en Colab. Las cinco parejas se probaron y produjeron la misma salida. El bloque 05 requiere Git.
 
 ## Práctica adicional: pedidos
