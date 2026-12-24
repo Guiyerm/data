@@ -238,7 +238,26 @@ Probé la lógica del script y el cuaderno con SQLite. La ejecución de Compose 
 
 </details>
 
-**Próximo:** módulo 08, SQL. Podemos usar los pedidos cargados para practicar filtros, agregaciones y controles de calidad.
+<details>
+
+<summary><strong>08 · SQL · 12 lecciones y 27 comprobaciones</strong></summary>
+
+Laboratorio con DuckDB, conectado al caso ficticio de pedidos del módulo anterior.
+
+- **01–03 · Consultas y filtros:** entorno analítico, selección, condiciones, orden y límites.
+- **04–05 · Agregaciones y calidad:** conteos, importes, agrupación y detección de duplicados.
+- **06–08 · Cruces y conciliación:** INNER/LEFT/FULL JOIN, anti-joins, self-join, CROSS JOIN, subconsultas y CTEs.
+- **09–12 · Operaciones y entorno:** escrituras aisladas, NULLs, rangos de timestamps, CSV con esquema explícito y persistencia local.
+
+**Caso de prueba:** origen y destino contienen 3 pedidos y 20.000 centavos cada uno. La conciliación detecta que falta P002 y sobra P009.
+
+[Ver guía y resultados](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_08/README.md) · [Consultas SQL](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_08/consultas.sql) · [![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_08/practica_sql.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/c97d74e1dbb5fa09e898c425b3d4b9c66c5b61ea/fundamentos/modulo_08/practica_sql.ipynb)
+
+Las 27 comprobaciones del script y las celdas del cuaderno pasaron con DuckDB local. El laboratorio utiliza datos ficticios.
+
+</details>
+
+**Próximo:** módulo 09, SQL analítico avanzado.
 
 <a name="actividad"></a>
 
@@ -248,6 +267,7 @@ Fechas de carga en **hora de Argentina**. La bitácora resume los hitos de la ra
 
 | Fecha | Qué se subió |
 | --- | --- |
+| **24/12/26** | Publiqué el laboratorio de SQL (12 lecciones, 27 comprobaciones), incluyendo conciliación, joins, NULLs, fechas y DuckDB. |
 | **21/12/26** | Completé las prácticas 07 y 08 de Docker: servicios de datos y ETL de pedidos con validación, rechazos y reejecución. |
 | **19/12/26** | Sumé las prácticas 05 y 06 de Docker: Compose, red interna y auditoría persistente. |
 | **18/12/26** | Agregué la práctica de conciliación con Docker: Python, Colab y Dockerfile. |
