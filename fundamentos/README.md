@@ -26,3 +26,11 @@ Ejecutá, por ejemplo, `python fundamentos/04_ventas_csv_a_json.py` desde la ra�
 ## Práctica adicional: pedidos
 
 Los ejercicios previos son propios y complementarios, no consignas oficiales: [guía de pedidos](../docs/guia.md), [scripts](../scripts/) y [notebooks](../notebooks/). Los casos incluyen duplicados, IDs vacíos, conciliación y diferencias entre origen y destino.
+
+## Proyectos integradores con datos reales
+
+Aplicación práctica de ingesta, modelado, validación y visualización. Estos son los tableros interactivos de los tres proyectos:
+
+- 🚍 **SUBE:** [Tablero de movilidad](https://sube-movilidad-gp.streamlit.app/) — Python, SQL, PostgreSQL, Streamlit y Plotly.
+- 🚢 **Cruceros:** [Tablero del Caribe y Bahamas](https://datastudio.google.com/reporting/c457f0d3-7cd5-4ee7-a2e4-c40496726802/page/1K2FG) · [Mediterráneo](https://datastudio.google.com/reporting/c457f0d3-7cd5-4ee7-a2e4-c40496726802/page/p_lzwq9r8iae) — Python, dbt Core, PostgreSQL y Looker Studio.
+- 🪙 **Cripto:** [Tablero de mercado y economía](https://datastudio.google.com/reporting/7a866daf-50cb-4814-bca5-2310cc75906e/page/nc3FG) — Python, DuckDB, PyArrow, Parquet, PostgreSQL y Looker Studio.
