@@ -296,7 +296,39 @@ Las 27 comprobaciones del script y las celdas del cuaderno pasaron con DuckDB lo
 
 </details>
 
-**Próximo:** módulo 10, Python para ingeniería de datos.
+<details>
+
+<summary><strong>10 · Python para ingeniería de datos · 7 lecciones y 17 comprobaciones</strong></summary>
+
+- **01–03 · Ingesta:** Pandas, tipos y lectura por bloques, API REST paginada con reintentos, JSON y huella SHA-256.
+- **04–06 · Transformación y carga:** normalización, rechazos, deduplicación, métricas por moneda y publicación idempotente en Parquet.
+- **07 · Proyecto ETL:** conciliación y bitácora de ejecución; bloqueo de publicación ante conflictos.
+
+**Caso práctico:** 7 observaciones recibidas, 4 claves válidas, 2 rechazos y 1 copia exacta. El reproceso no duplica datos.
+
+[Ver guía y resultados](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_10/README.md) · [![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_10/practica_python_datos.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/bfa0be659ad4e4ee51cb0fe49f91a93df247e4ab/fundamentos/modulo_10/practica_python_datos.ipynb)
+
+17 comprobaciones aprobadas en Python y en las celdas del notebook ejecutadas localmente. API simulada y datos ficticios.
+
+</details>
+
+<details>
+
+<summary><strong>11 · Calidad de datos y testing de pipelines · 10 lecciones y 28 pruebas</strong></summary>
+
+- **01–04 · Calidad y contratos:** dimensiones, esquema, reglas de negocio, claves duplicadas y cuarentena.
+- **05–07 · Controles:** conciliación por clave, cobertura, frescura y protección de datos.
+- **08–10 · Testing:** quality gate, alertas simuladas, publicación transaccional, replay y rollback. Extensión opcional con Great Expectations.
+
+**Caso práctico:** 3 pedidos válidos por ARS 380; al reprocesar no se agregan filas. Un lote defectuoso de 10 registros con 7 rechazos se bloquea sin cambiar el datamart.
+
+[Ver guía y resultados](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_11/README.md) · [Suite de pruebas](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_11/test_calidad.py) · [Ejemplo Great Expectations](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_11/ejemplo_gx.py) · [![Python](assets/etiqueta-python.svg)](https://github.com/Guiyerm/data/blob/estudio/sesion-02/fundamentos/modulo_11/practica_calidad.py) [![Colab](assets/etiqueta-colab.svg)](https://colab.research.google.com/github/Guiyerm/data/blob/abf76f91dbc70484011617353641a727d0f6ac42/fundamentos/modulo_11/practica_calidad.ipynb)
+
+28 pruebas superadas con unittest y notebook local. Great Expectations y pytest son extensiones opcionales no ejecutadas.
+
+</details>
+
+**Próximo:** módulo 12, Data Warehouse y modelado dimensional.
 
 <a name="actividad"></a>
 
@@ -306,6 +338,7 @@ Fechas de carga en **hora de Argentina**. La bitácora resume los hitos de la ra
 
 | Fecha | Qué se subió |
 | --- | --- |
+| **26/12/26** | Sumé los módulos 10 (Python para ingeniería) y 11 (calidad y testing), con 17 lecciones, 45 comprobaciones y notebooks para Colab. |
 | **24/12/26** | Publiqué los módulos SQL (12 lecciones, 27 comprobaciones) y SQL analítico avanzado (8 lecciones, 18 comprobaciones), con historial de pedidos y proyecto de cohortes. |
 | **21/12/26** | Completé las prácticas 07 y 08 de Docker: servicios de datos y ETL de pedidos con validación, rechazos y reejecución. |
 | **19/12/26** | Sumé las prácticas 05 y 06 de Docker: Compose, red interna y auditoría persistente. |
