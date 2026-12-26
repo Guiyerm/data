@@ -13,5 +13,5 @@
 Aplicación práctica de ingesta, modelado, validación y visualización. Estos son los tableros interactivos de los tres proyectos:
 
 - 🚍 **SUBE:** [Tablero de movilidad](https://sube-movilidad-gp.streamlit.app/) — Python, SQL, PostgreSQL, Streamlit y Plotly.
-- 🚢 **Cruceros:** [Tablero del Caribe y Bahamas](https://datastudio.google.com/reporting/c457f0d3-7cd5-4ee7-a2e4-c40496726802/page/1K2FG) · [Mediterráneo](https://datastudio.google.com/reporting/c457f0d3-7cd5-4ee7-a2e4-c40496726802/page/p_lzwq9r8iae) — Python, dbt Core, PostgreSQL y Looker Studio.
+- 🚢 **Cruceros:** [Tablero del Caribe y Bahamas](https://datastudio.google.com/reporting/c457f0d3-7cd5-4ee7-a2e4-c40496726802/page/1K2FG) · [Mediterráneo](https://datastudio.google.com/reporting/c457f0d3-7cd5-4ee7-a2e4-c40496726802/page/p_lzwq9r8iae) · **Móvil:** [Caribe](https://datastudio.google.com/reporting/d75126d6-0ac0-4a87-b692-9b612631ef13/page/Zj3FG) · [Mediterráneo](https://datastudio.google.com/reporting/d75126d6-0ac0-4a87-b692-9b612631ef13/page/p_oy2fnvfkae) — Python, dbt Core, PostgreSQL y Looker Studio.
 - 🪙 **Cripto:** [Tablero de mercado y economía](https://datastudio.google.com/reporting/7a866daf-50cb-4814-bca5-2310cc75906e/page/nc3FG) — Python, DuckDB, PyArrow, Parquet, PostgreSQL y Looker Studio.
