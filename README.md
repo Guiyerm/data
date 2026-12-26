@@ -18,7 +18,15 @@ Tableros interactivos de acceso público. Cada proyecto parte de una fuente real
 | **Cruceros · Inteligencia de turismo** | ¿Qué itinerarios, puertos y navieras concentran la oferta? ¿Cómo comparar tarifas iniciales por noche, destino y duración? | [Caribe y Bahamas](https://datastudio.google.com/reporting/c457f0d3-7cd5-4ee7-a2e4-c40496726802/page/1K2FG) · [Mediterráneo](https://datastudio.google.com/reporting/c457f0d3-7cd5-4ee7-a2e4-c40496726802/page/p_lzwq9r8iae) |
 | **Cripto · Mercado y contexto económico** | ¿Cómo varían los precios y costos entre exchanges y redes? ¿Qué brecha tienen las stablecoins frente al dólar y cómo se relacionan los datos de Bitcoin con indicadores económicos? | [Abrir Looker Studio](https://datastudio.google.com/reporting/7a866daf-50cb-4814-bca5-2310cc75906e/page/nc3FG) |
 
-**Detrás de los tableros:** Python, SQL, PostgreSQL, dbt, DuckDB, Parquet, Streamlit y Looker Studio. Cargas incrementales, conciliación por clave, controles de calidad, separación de ambientes y trazabilidad de ejecución. Los datos públicos se muestran en modo de consulta; los insumos y controles técnicos no se exponen desde los tableros.
+### Herramientas por proyecto
+
+| Proyecto | Ingesta y transformación | Almacenamiento | Visualización |
+| --- | --- | --- | --- |
+| **SUBE** | Python, SQL, CSV, GitHub Actions (validación) | PostgreSQL (Neon) | Streamlit, Plotly |
+| **Cruceros** | Python, Requests, SQL, dbt Core, GitHub Actions (validación) | PostgreSQL (Neon), almacenamiento de JSON | Looker Studio |
+| **Cripto** | Python, Requests, DuckDB, PyArrow, SQL, GitHub Actions (validación) | Parquet, PostgreSQL (Neon), almacenamiento de objetos | Looker Studio |
+
+En los tres proyectos utilicé DBeaver y Git/GitHub. Apliqué una arquitectura de capas, conciliación por clave, controles de calidad, separación de ambientes y trazabilidad de ejecución. Los tableros son de consulta; los controles internos no se exponen al usuario final.
 
 Las tarifas de cruceros son referencias de oferta y no ventas; los usos de SUBE no representan pasajeros únicos; el tablero cripto es analítico y no brinda asesoramiento financiero.
 
