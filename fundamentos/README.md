@@ -21,6 +21,10 @@ Ejercicios resueltos en el orden de la [ruta de BigDataStack](https://bigdatasta
 
 - **09:** [SQL analítico avanzado — 8 lecciones, 18 comprobaciones](modulo_09/README.md). Ventanas, historial, optimización, Parquet/JSON y proyecto de cohortes.
 
+- **10:** [Python para ingeniería de datos — 7 lecciones, 17 comprobaciones](modulo_10/README.md). Pandas, APIs, reintentos, normalización, Parquet, ETL y bitácora.
+
+- **11:** [Calidad de datos y testing de pipelines — 10 lecciones, 28 pruebas](modulo_11/README.md). Contratos, cuarentena, conciliación, frescura, datos personales, publicación controlada y pruebas de regresión.
+
 Ejecutá, por ejemplo, `python fundamentos/04_ventas_csv_a_json.py` desde la raíz, o abrí el notebook correspondiente en Colab. Las cinco parejas se probaron y produjeron la misma salida. El bloque 05 requiere Git.
 
 ## Práctica adicional: pedidos
