@@ -8,6 +8,20 @@
 
 [Ver fechas de actividad](#actividad)
 
+## Proyectos con datos reales
+
+Tableros interactivos de acceso público. Cada proyecto parte de una fuente real, transforma los datos en capas analíticas y entrega indicadores para responder preguntas concretas.
+
+| Proyecto | Preguntas que responde | Ver tablero |
+| --- | --- | --- |
+| **SUBE · Movilidad urbana** | ¿Cómo evoluciona la demanda de transporte? ¿Qué servicios concentran los usos? ¿Cómo cambian los patrones por día, región y tipo de transporte? | [Abrir Streamlit](https://sube-movilidad-gp.streamlit.app/) |
+| **Cruceros · Inteligencia de turismo** | ¿Qué itinerarios, puertos y navieras concentran la oferta? ¿Cómo comparar tarifas iniciales por noche, destino y duración? | [Caribe y Bahamas](https://datastudio.google.com/reporting/c457f0d3-7cd5-4ee7-a2e4-c40496726802/page/1K2FG) · [Mediterráneo](https://datastudio.google.com/reporting/c457f0d3-7cd5-4ee7-a2e4-c40496726802/page/p_lzwq9r8iae) |
+| **Cripto · Mercado y contexto económico** | ¿Cómo varían los precios y costos entre exchanges y redes? ¿Qué brecha tienen las stablecoins frente al dólar y cómo se relacionan los datos de Bitcoin con indicadores económicos? | [Abrir Looker Studio](https://datastudio.google.com/reporting/7a866daf-50cb-4814-bca5-2310cc75906e/page/nc3FG) |
+
+**Detrás de los tableros:** Python, SQL, PostgreSQL, dbt, DuckDB, Parquet, Streamlit y Looker Studio. Cargas incrementales, conciliación por clave, controles de calidad, separación de ambientes y trazabilidad de ejecución. Los datos públicos se muestran en modo de consulta; los insumos y controles técnicos no se exponen desde los tableros.
+
+Las tarifas de cruceros son referencias de oferta y no ventas; los usos de SUBE no representan pasajeros únicos; el tablero cripto es analítico y no brinda asesoramiento financiero.
+
 ## ![](assets/seccion-01.svg) Sobre mí
 
 Trabajo como Data Engineer en el sector bancario. Desarrollo y mantengo flujos de datos, investigo incidentes de carga y valido que los datos coincidan entre origen y destino antes de que se usen en reportes. Me interesa especialmente detectar cuándo dos cargas tienen el mismo total, pero no contienen los mismos registros.
